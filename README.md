@@ -1,1 +1,1 @@
-# spi-lab005-aviagetto
+## O Projekcie i zdanie opisujace projekt
